@@ -38,6 +38,8 @@
 @@||new.ksd-images.lt^$important
 @@||pay.every-pay.eu^$important
 @@||montonio.com^$important
+@@||api.norstat.no^$important
+@@||norstatpanel.com^$important
 
 ! The rest
 @@||1182.ee^
