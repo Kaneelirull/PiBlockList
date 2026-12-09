@@ -1,6 +1,45 @@
 ! Title: My whitelist
 ! Import into AdGuard Home under Filters > DNS allowlists.
 
+! Custom exceptions whole domain
+@@||www.treamer.com^$important
+@@||logfiles.zoom.us^$important
+@@||translate.google.com^$important
+@@||duckdns.org^$important
+@@||augment.eco^$important
+@@||url4672.fairown.com^$important
+@@||www.xn--kmblustnnid-thbg.ee^$important
+@@||www.kümblustünnid.ee
+@@||analytics.google.com
+@@||stats.uptimerobot.com
+@@||s.click.aliexpress.com^$important
+@@||stat.ee^$important
+@@||ziffstatic.com/jst/zdconsent.js$domain=speedtest.net
+@@||cdn.ziffstatic.com^$important
+@@||www.lottoland.com^$important
+@@||www.redditinc.com^$important
+@@||www.teliatv.ee^$important
+@@||sso.teliatv.ee^$important
+@@||static.teliatv.ee^$important
+@@||inet-static.mw.elion.ee^$important
+@@||se-svt-endpoint.2cnt.net^$important
+@@||tracker.tleechreload.org^$important
+@@||config.uca.cloud.unity3d.com^$important
+@@||cdp.cloud.unity3d.com^$important
+@@||telia.ee^$important
+@@||click.mailing.ticketmaster.com^$client='192.168.0.55'
+@@||click.mailing.ticketmaster.com^$important
+@@||ac-eu-link.hijuconn.com^$important
+@@||cv.ee^$important
+@@||cvkeskus.ee^$important
+@@||nami-nami.ee^$important
+@@||k-rauta.ee^$important
+@@||1a.ee^$important
+@@||new.ksd-images.lt^$important
+@@||pay.every-pay.eu^$important
+@@||montonio.com^$important
+
+! The rest
 @@||1182.ee^
 @@||24.ee^
 @@||24a.ee^
