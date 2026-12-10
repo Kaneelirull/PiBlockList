@@ -40,26 +40,27 @@
 @@||montonio.com^$important
 @@||api.norstat.no^$important
 @@||norstatpanel.com^$important
-
+@@||analytics.svt.se^$important
 @@||api.subdl.com^$important
 @@||media-public.canva.com^$important
+
 ! OnePlus EU OTA updates
-@@||component-ota-eu.allawnos.com^
-@@||component-ota-eu.allawntech.com^
+@@||component-ota-eu.allawnos.com^$important
+@@||component-ota-eu.allawntech.com^$important
 
 ! OTA firmware download CDN
-@@||allawnfs.com^
+@@||allawnfs.com^$important
 
 ! Legacy OnePlus update servers
-@@||otafsg1.h2os.com^
-@@||otafs.foreign.coloros.com^
-@@||oxygenos.oneplus.net^
+@@||otafsg1.h2os.com^$important
+@@||otafs.foreign.coloros.com^$important
+@@||oxygenos.oneplus.net^$important
 
 ! Google Android OTA
-@@||android.googleapis.com^
-@@||ota.googlezip.net^
-@@||gvt1.com^
-@@||gvt2.com^
+@@||android.googleapis.com^$important
+@@||ota.googlezip.net^$important
+@@||gvt1.com^$important
+@@||gvt2.com^$important
 
 ! The rest
 @@||1182.ee^
