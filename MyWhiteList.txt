@@ -43,6 +43,8 @@
 @@||analytics.svt.se^$important
 @@||api.subdl.com^$important
 @@||media-public.canva.com^$important
+@@||auth.atlassian.com^$important
+@@||sbotcatalyst.geniussports.com^$important
 
 ! OnePlus EU OTA updates
 @@||component-ota-eu.allawnos.com^$important
