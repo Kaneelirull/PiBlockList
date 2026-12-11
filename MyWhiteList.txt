@@ -45,6 +45,10 @@
 @@||media-public.canva.com^$important
 @@||auth.atlassian.com^$important
 @@||sbotcatalyst.geniussports.com^$important
+@@||reolink.com^
+@@||reolink.us^
+@@||pi.swedbank.com^$important
+@@||multibank.swedbank.com^$important
 
 ! OnePlus EU OTA updates
 @@||component-ota-eu.allawnos.com^$important
