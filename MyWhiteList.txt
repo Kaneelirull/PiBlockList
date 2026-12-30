@@ -49,6 +49,7 @@
 @@||reolink.us^
 @@||pi.swedbank.com^$important
 @@||multibank.swedbank.com^$important
+@@||failbox.pro^$important
 
 ! OnePlus EU OTA updates
 @@||component-ota-eu.allawnos.com^$important
@@ -622,3 +623,23 @@
 @@||zalando.ee^
 @@||ziphome.ee^
 @@||zookaralyste.ee^
+@@||study.kood.tech^$important
+@@||petkit.com^$important
+@@||petkt.com^$important
+@@||petkit.cn^$important
+@@||api.eu-pet.com^$important
+@@||www.kv.ee^$important
+@@||api.campaigns.notino.com^$important
+@@||cdn.notino.luigisbox.com^$important
+@@||cdn.notinoimg.com^$important
+@@||webs.norstatsurveys.com^$important
+@@||aws.norstat.no^$important
+@@||web.norstatsurveys.com^$important
+@@||www.smartposti.ee^$important
+@@||wolt-menu-images-cdn.wolt.com^$important
+@@||www.manumi.eu^$important
+@@||my.smartposti.ee^$important
+@@||content.cdn.viber.com^$important
+@@||www.airbnb.com^$important
+@@||api.airbnb.com^$important
+@@||d0a7e.airbnb.com^$important
